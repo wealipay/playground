@@ -3,7 +3,7 @@
   "services": {
     "backend": {
       "root": "backend/",
-      "entrypoint": "main.go",
+      "entrypoint": "cmd/server/main.go",
       "runtime": "go"
     },
     "frontend": {
